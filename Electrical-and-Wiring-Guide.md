@@ -1,0 +1,3 @@
+-how everything is organized on the breadboard
+-faceplate
+-hooking up the arduino 
