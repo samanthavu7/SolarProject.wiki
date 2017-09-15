@@ -1,11 +1,11 @@
-Recommendation for Motion Sensor
+# Recommendation for Motion Sensor
 
-Purpose: Part of the child lock system (To prevent a child/pet from entering the dryer when it’s operating).
+**Purpose:** Part of the child lock system (To prevent a child/pet from entering the dryer when it’s operating).
 
-Types of Motion Sensors
-Passive Infrared (PIR)
-Detects body heat (infrared energy)
-Tripped when object blocks too many grid zones and infrared levels change rapidly
+**Types of Motion Sensors**
++ Passive Infrared (PIR)
+++ Detects body heat (infrared energy)
+++ Tripped when object blocks too many grid zones and infrared levels change rapidly
 Microwave
 Sends out MW pulses and measures reflection off moving object
 Covers a larger area than PIR
