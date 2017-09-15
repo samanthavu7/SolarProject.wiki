@@ -4,7 +4,7 @@
 
 **Types of Motion Sensors**
 + Passive Infrared (PIR)
-++ Detects body heat (infrared energy)
++ Detects body heat (infrared energy)
 ++ Tripped when object blocks too many grid zones and infrared levels change rapidly
 Microwave
 Sends out MW pulses and measures reflection off moving object
